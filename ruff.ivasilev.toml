@@ -32,7 +32,7 @@ ignore-names = ["*Exception"]  # Allow non-error exceptions
   "D1",
 
   # Allow test_* methods that do not use self
-  "no-self-use"
+  "unused-self"
 ]
 
 [lint]
@@ -96,4 +96,7 @@ ignore = [
 
   # Forbidding errors with messages is a bit too much
   "raise-vanilla-args",
+
+  # We use some generic non-error exceptions sometimes
+  "exception-class-without-error-suffix",
 ]
