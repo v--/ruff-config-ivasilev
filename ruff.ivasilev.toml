@@ -19,10 +19,6 @@ convention = "google"
 ignore-names = ["*Exception"]  # Allow non-error exceptions
 
 [lint.per-file-ignores]
-"__init__.py" = [
-  # Do not report unused imports when bulk exporting
-  "unused-import"
-]
 "conftest.py" = [
   # Disable pydocstyle undocumented-* rules for fixtures
   "D1",
