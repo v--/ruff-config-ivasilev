@@ -3,9 +3,6 @@ line-length = 120
 [format]
 quote-style = "single"
 
-[lint.isort]
-lines-after-imports = 2
-
 [lint.flake8-comprehensions]
 allow-dict-calls-with-keyword-arguments = true
 

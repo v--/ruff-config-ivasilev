@@ -1,6 +1,6 @@
 [project]
 name = "ruff-config-ivasilev"
-version = "0.17.post2"
+version = "0.17.post3"
 description = "Shared ruff configuration."
 readme = "README.md"
 requires-python = ">=3.10"
